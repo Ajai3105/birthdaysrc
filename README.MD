@@ -2,7 +2,6 @@
 
 ## About
 An interactive, multi-scene birthday surprise web experience built with custom animations, canvas effects, background music, photo memories, scratch-off coupons, and a heartfelt envelope letter.
-
 ## Technologies Used
 - **HTML5** (Semantic structure & Canvas elements)
 - **CSS3** (Custom themes, animations, responsive layout)
